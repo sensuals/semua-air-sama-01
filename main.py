@@ -9,8 +9,8 @@ that proves it.
 import os
 
 ENTRY = (
-    "Tidak sama: air yang sama tidak pernah pulang, "
-    "ia cuma berganti tangan."
+    "Tidak sama: keringat itu air habis lembur, "
+    "air minum baru melamar kerja, belum tentu diterima."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
