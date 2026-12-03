@@ -2,16 +2,17 @@
 
 The contest asks whether all water is the same, and why, in
 one line of at most 140 characters. The line below takes a
-side first, then proves it with one test: blood is mostly
-water, yet a transfusion of plain water would not save you,
-so composition alone does not make two waters the same.
+side first, then proves it with one scene anyone can test:
+the finger-rinse bowl at a warteg starts clear and ends
+spicy, because what dissolved in it changed the water
+itself, not just its name or its history.
 """
 
 import os
 
 ENTRY = (
-    "Tidak sama: darahmu kebanyakan air, "
-    "transfusi air putih harusnya menyelamatkanmu."
+    "Tidak: air kobokan warteg mulai bening, "
+    "berakhir pedas jadi kuah sambal."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 140
